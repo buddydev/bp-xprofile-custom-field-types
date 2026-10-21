@@ -87,7 +87,7 @@ class Field_Type_Multi_Select_Taxonomy extends \BP_XProfile_Field_Type implement
 	public function edit_field_options_html( array $args = array() ) {
 		global $field;
 		$taxonomy_selected = self::get_selected_taxonomy( $field->id );
-		$terms_selected    = maybe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $this->field_obj->id, $args['user_id'] ) );
+		$terms_selected    = bpxcftr_safe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $this->field_obj->id, $args['user_id'] ) );
 
 		$html = '';
 

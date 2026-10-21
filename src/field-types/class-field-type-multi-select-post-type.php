@@ -88,7 +88,7 @@ class Field_Type_Multi_Select_Post_Type extends \BP_XProfile_Field_Type implemen
 	    global $field;
 
 		$post_type_selected = self::get_selected_post_type( $field->id );
-		$posts_selected     = maybe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $this->field_obj->id, $args['user_id'] ) );
+		$posts_selected     = bpxcftr_safe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $this->field_obj->id, $args['user_id'] ) );
 
 		$html = '';
 

@@ -159,3 +159,20 @@ function bpxcftr_get_current_field() {
 function bpxcftr_set_current_field( $field ) {
 	bp_xprofile_cftr()->data->current_field = $field;
 }
+
+/**
+ * Safely unserializes data.
+ *
+ * @param mixed $data Data to be unserialized.
+ *
+ * @return mixed
+ */
+function bpxcftr_safe_unserialize( $data ) {
+	if ( is_serialized( $data ) ) { // Don't attempt to unserialize data that wasn't serialized going in.
+		return @unserialize( trim( $data, array(
+			'allowed_classes' => false,
+		) ) );
+	}
+
+	return $data;
+}

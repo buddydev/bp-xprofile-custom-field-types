@@ -105,7 +105,7 @@ class Field_Upload_Helper {
 				// @todo improve.
 				$data->value = '';
 			} else {
-				$values = maybe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $field_id, $data->user_id ) );
+				$values = bpxcftr_safe_unserialize( \BP_XProfile_ProfileData::get_value_byid( $field_id, $data->user_id ) );
 				$data->value = $values;
 			}
 			return;

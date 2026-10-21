@@ -46,7 +46,7 @@ class Field_Type_From_To extends \BP_XProfile_Field_Type {
 		// does the value field exists.
 		$data_exists = isset( $field->data ) && ! empty( $field->data->id );
 
-		$data = $data_exists ? maybe_unserialize( $field->data->value ) : array(
+		$data = $data_exists ? bpxcftr_safe_unserialize( $field->data->value ) : array(
 			'from' => self::get_from_value( $field->id ),
 			'to'   => self::get_to_value( $field->id ),
 		);
