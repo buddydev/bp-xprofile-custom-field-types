@@ -111,6 +111,9 @@ We will love to work with you. Please let us know if you need any of our [servic
 3. profile view screenshot-3.png
 
 == Changelog ==
+= 1.3.2 =
+ * Fixes a security issue when unserialize may have been unsafe.
+
 = 1.3.1 =
  * Fixes issue with From/To field quoting the value incorrectly. Props @tukskyk .
 
