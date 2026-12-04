@@ -2,8 +2,8 @@
 Contributors: buddydev, sbrajesh, raviousprime
 Tags: buddypress, xprofile, fields, buddypress-profile-field-types
 Requires at least: 5.0
-Tested up to: 6.9.4
-Stable tag: 1.3.1
+Tested up to: 7.1.5
+Stable tag: 1.3.3
 License: GPLv2
 
 Buddypress Xprofile Custom Field Types adds extra custom profile fields to BuddyPress. Field types are: Birthdate, Email, Url etc.
@@ -111,6 +111,10 @@ We will love to work with you. Please let us know if you need any of our [servic
 3. profile view screenshot-3.png
 
 == Changelog ==
+= 1.3.3 =
+ * Fixes a type in safe serialization function.
+ * Thanks to @tommusrhodus for reporting the issue.
+
 = 1.3.2 =
  * Fixes a security issue when unserialize may have been unsafe.
 
